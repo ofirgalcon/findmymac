@@ -1,4 +1,4 @@
-<h2><span data-i18n="findmymac.title"></span></h2>
+<h2 data-i18n="findmymac.title"></h2>
   
 <div id="findmymac-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 

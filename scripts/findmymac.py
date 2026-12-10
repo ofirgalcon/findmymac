@@ -10,7 +10,6 @@ import shutil
 import tempfile
 import plistlib
 
-sys.path.insert(0, '/usr/local/munkireport')
 
 from munkilib import FoundationPlist
 

@@ -1,4 +1,4 @@
-i18n_title: findmymac.title
+i18n_title: findmymac.listing.title
 js_link: module/findmymac/js/findmymac
 table:
   - column: machine.computer_name
