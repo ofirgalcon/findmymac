@@ -11,6 +11,8 @@ import tempfile
 import plistlib
 
 
+sys.path.insert(0, '/usr/local/munkireport')
+
 from munkilib import FoundationPlist
 
 def get_findmy_legacy():
