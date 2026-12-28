@@ -8,8 +8,6 @@ import re
 import sqlite3
 import shutil
 import tempfile
-import plistlib
-
 
 sys.path.insert(0, '/usr/local/munkireport')
 
@@ -185,7 +183,7 @@ def _unarchive_blob(blob):
     except Exception:
         pass
     try:
-        pl = plistlib.loads(blob)
+        pl = FoundationPlist.readPlistFromString(blob)
         objects = pl.get('$objects') if isinstance(pl, dict) else None
         if not objects:
             return pl
